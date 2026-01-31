@@ -1,0 +1,109 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{name1}-{date_of_birth}",
+ "creation": "2025-09-03 14:00:25.629422",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_kuc6",
+  "student_id",
+  "name1",
+  "gender",
+  "date_of_birth",
+  "enrollment_date",
+  "section_break_si21",
+  "student_marks",
+  "section_break_9pwc",
+  "notes",
+  "grade"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_kuc6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "student_id",
+   "fieldtype": "Int",
+   "label": "Student ID"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Gender",
+   "options": "\nMale\nFemale"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Data",
+   "label": "Grade",
+   "read_only": 1
+  },
+  {
+   "fieldname": "enrollment_date",
+   "fieldtype": "Date",
+   "label": "Enrollment Date"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Notes"
+  },
+  {
+   "fieldname": "section_break_si21",
+   "fieldtype": "Section Break",
+   "label": "Subjects"
+  },
+  {
+   "fieldname": "section_break_9pwc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "student_marks",
+   "fieldtype": "Table",
+   "label": "Subject Child Table",
+   "options": "Child Student Marks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-16 10:52:11.805313",
+ "modified_by": "vrutantpatel999@gmail.com",
+ "module": "Demo module",
+ "name": "Student",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "read_only": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

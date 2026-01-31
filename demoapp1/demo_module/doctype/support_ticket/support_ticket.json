@@ -1,0 +1,86 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "TKT-.#####",
+ "creation": "2025-09-04 14:19:46.985845",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_toy9",
+  "customer",
+  "issue_type",
+  "description",
+  "priority",
+  "status",
+  "fetch_from_functionality"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_toy9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "customer",
+   "options": "Customer Ticket"
+  },
+  {
+   "fieldname": "issue_type",
+   "fieldtype": "Select",
+   "label": "issue type",
+   "options": "Bug\nFeature Request\nComplaint\nOther"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "description"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "priority",
+   "options": "Low\nMedium\nHigh\nUrgent"
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "status",
+   "options": "Open\nIn Progress\nResolved\nClosed"
+  },
+  {
+   "fetch_from": "customer.cname",
+   "fieldname": "fetch_from_functionality",
+   "fieldtype": "Data",
+   "label": "fetch from functionality"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-05 17:17:56.680867",
+ "modified_by": "Administrator",
+ "module": "Demo module",
+ "name": "Support Ticket",
+ "naming_rule": "Set by user",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

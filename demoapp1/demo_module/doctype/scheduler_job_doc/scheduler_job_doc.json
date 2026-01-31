@@ -1,0 +1,63 @@
+{
+ "actions": [],
+ "autoname": "SEN-.###",
+ "creation": "2025-09-17 13:35:23.044632",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_splj",
+  "sentence",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_splj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "sentence",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "sentence",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Scheduler Job Doc",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-19 10:56:57.956274",
+ "modified_by": "Administrator",
+ "module": "Demo module",
+ "name": "Scheduler Job Doc",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,46 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2025-11-08 15:55:58.071231",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "linkall"
+ ],
+ "fields": [
+  {
+   "fieldname": "linkall",
+   "fieldtype": "Read Only",
+   "label": "Your all doctype",
+   "options": "DocType"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-09 13:06:37.921042",
+ "modified_by": "Administrator",
+ "module": "Demo module",
+ "name": "Link FIeld",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

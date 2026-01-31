@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": ".###",
+ "creation": "2025-09-02 10:21:23.187439",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_gbzg",
+  "first_name",
+  "last_name",
+  "child_field",
+  "fav_work"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_gbzg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "first name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "last name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "child_field",
+   "fieldtype": "Table",
+   "label": "child field",
+   "options": "child doctype"
+  },
+  {
+   "fieldname": "fav_work",
+   "fieldtype": "Data",
+   "label": "fav work"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-02 17:15:59.963230",
+ "modified_by": "Administrator",
+ "module": "Demo module",
+ "name": "parent doctype",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

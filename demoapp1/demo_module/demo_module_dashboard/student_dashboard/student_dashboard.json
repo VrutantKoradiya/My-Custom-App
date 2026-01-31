@@ -1,0 +1,25 @@
+{
+ "cards": [
+  {
+   "card": "Student Number Card"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Student Dashboard Chart",
+   "width": "Full"
+  }
+ ],
+ "creation": "2025-09-26 12:03:26.370938",
+ "dashboard_name": "Student Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2025-09-26 12:07:59.667052",
+ "modified_by": "Administrator",
+ "module": "Demo module",
+ "name": "Student Dashboard",
+ "owner": "Administrator"
+}

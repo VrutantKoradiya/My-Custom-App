@@ -1,0 +1,23 @@
+[
+ {
+  "description": "this is an 2 wheeler",
+  "docstatus": 0,
+  "doctype": "Vechicle Type",
+  "modified": "2025-09-20 10:21:04.083766",
+  "name": "Two wheeler"
+ },
+ {
+  "description": "this is an heavy vechiles",
+  "docstatus": 0,
+  "doctype": "Vechicle Type",
+  "modified": "2025-09-20 10:21:49.369619",
+  "name": "Heavy vechiles"
+ },
+ {
+  "description": "this is an 4 wheeler",
+  "docstatus": 0,
+  "doctype": "Vechicle Type",
+  "modified": "2025-09-20 10:21:27.135681",
+  "name": "Four Wheeler"
+ }
+]

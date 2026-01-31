@@ -1,0 +1,45 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-02 10:20:52.723020",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_imiq",
+  "fac_car",
+  "fav_game"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_imiq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "fac_car",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "fac car"
+  },
+  {
+   "fieldname": "fav_game",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "fav game"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-02 10:31:50.071104",
+ "modified_by": "Administrator",
+ "module": "Demo module",
+ "name": "child doctype",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

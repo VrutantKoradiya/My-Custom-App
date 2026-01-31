@@ -1,0 +1,30 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2025-09-30 14:54:35.956860",
+ "disabled": 1,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letter_head": "Profile Laterhead",
+ "letterhead": null,
+ "modified": "2025-09-30 15:14:37.435723",
+ "modified_by": "Administrator",
+ "module": "Demo module",
+ "name": "Demo Student Custom",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Student",
+ "reference_report": "",
+ "report_name": "Demo Student Custom",
+ "report_type": "Custom Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

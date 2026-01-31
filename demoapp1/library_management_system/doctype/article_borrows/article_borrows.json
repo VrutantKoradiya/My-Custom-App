@@ -1,0 +1,45 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-21 17:17:46.660196",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "article_name",
+  "column_break_25e5",
+  "artical_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "artical_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Artical Id"
+  },
+  {
+   "fieldname": "column_break_25e5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "article_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Article Name"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-21 17:38:53.108808",
+ "modified_by": "Administrator",
+ "module": "Library Management System",
+ "name": "Article Borrows",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
